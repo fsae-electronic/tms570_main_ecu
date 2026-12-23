@@ -1,5 +1,7 @@
 # TMS570 Main ECU (rewrite)
 
+Part of the [Formula SAE Electric ECU](https://fsae-electronic.github.io/fsae-ecu/) project by ITBA students. See the website for the boards, videos and test results.
+
 Firmware for the Main ECU on a **Texas Instruments TMS570LS1224** (ARM
 Cortex-R4, big-endian), running **FreeRTOS**. This is a clean rewrite of
 [`tms570_freertos`](https://github.com/fsae-electronic/tms570_freertos),
